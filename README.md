@@ -16,6 +16,7 @@ Software engineer in San Francisco — 10+ years building reliable, scalable, an
 
 | Project | What it is |
 | --- | --- |
+| [Energy-Exchange-Platform](https://github.com/anuragjha/Energy-Exchange-Platform) | Decentralized multi-agent trading system — autonomous IoT device agents negotiate and settle energy trades on a shared ledger (Go, EdgeX) |
 | [sfdfs](https://github.com/anuragjha/sfdfs) | HDFS-style distributed file system — fault tolerance, probabilistic routing, 12-node cluster |
 | [beeFunded](https://github.com/anuragjha/beeFunded) | Proof-of-work blockchain with gossip protocol and Merkle Patricia trie, plus a crowdfunding app |
 | [fastapi-project-template](https://github.com/anuragjha/fastapi-project-template) | Production-shaped FastAPI + MongoDB + Docker service template |
